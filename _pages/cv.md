@@ -25,7 +25,7 @@ Work experience
 * February 2025-July 2025: 5 months long research internship
   * Location: **Mila - Quebec AI Institute** (Montréal, Canada)
   * Topic: SVD based methods for reducing the memory cost of KV caching in transformers
-  * Supervisor: <a href="https://mila.quebec/fr/annuaire/guillaume-rabusseau" target="_blank">Guillaume Rabusseau</a>, also working with <a href="Beheshteh Tolouei Rakhshan" target="_blank">https://brakhshan.github.io/index.html</a>
+  * Supervisor: <a href="https://mila.quebec/fr/annuaire/guillaume-rabusseau" target="_blank">Guillaume Rabusseau</a>, also working with <a href="https://brakhshan.github.io/index.html" target="_blank">Beheshteh Tolouei Rakhshan</a>
 
 * October 2024-January 2025: 3 months long research internship
   * Location: **ROMA team at ENS de Lyon** (Lyon, France)
